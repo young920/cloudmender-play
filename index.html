@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>云海修补师 · 风停的岛</title><link rel="stylesheet" href="style.css"><link rel="license" href="THIRD_PARTY.md"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>云海修补师 · 风停的岛</title><link rel="stylesheet" href="style.css"><link rel="license" href="THIRD_PARTY.md"><link rel="icon" href="star.svg"></head>
 <body><main id="game"><canvas id="world" aria-label="云海浮岛，使用 WASD 移动，拖动调整视角"></canvas>
 <div id="vignette"></div><header id="hud"><div class="brand"><span class="eyebrow">CLOUDMENDER / 第一章</span><h1>风停的岛</h1></div><div class="hud-right"><button id="mapBtn" aria-label="打开岛屿地图">地图</button><button id="journalBtn" aria-label="打开手记">手记 <span id="noteCount">0/3</span></button><button id="mute" aria-label="切换声音">声音 · 开</button><button id="portrait" aria-label="切换人物近景和侧面">人物</button><button id="season" aria-label="切换四季景色" title="点击切换春、夏、秋、冬">春 · 花信</button><button id="quality" aria-label="切换画质">画质 · 精细</button><button id="pauseBtn" aria-label="暂停游戏">Ⅱ</button></div></header>
 <aside id="quest"><span class="eyebrow">修补清单</span><p id="questText"></p><div id="repairDots"></div></aside>
@@ -12,4 +12,4 @@
 <section id="pause" class="overlay" hidden><div class="paper compact"><p class="eyebrow">歇一会儿，云还在走。</p><h2>旅途暂停</h2><button id="resume" class="primary">继续修补</button><label class="volume">声音音量 <input id="volume" type="range" min="0" max="1" step="0.05" value="0.55"></label><button id="reset" class="quiet">重新开始本章</button><p class="fine">进度自动保存于此浏览器。<br>把风、雨和种子的歌，留在岛上。</p></div></section>
 <section id="ending" class="screen" hidden><div class="ending-copy"><p class="eyebrow">第一章 · 修补完成</p><h2>有些春天，<br>需要有人先动手。</h2><p>风有了方向，雨有了归处。<br>那封没能寄出的信，终于开成了花。</p><div id="endingStats"></div><button id="exploreAgain" class="primary">留在岛上看看</button><button id="restartEnd" class="quiet">再走一遍这段旅程</button><span class="fine">《云海修补师》· 风停的岛</span></div></section>
 <div id="fatal" class="overlay" hidden><div class="paper"><h2>画面暂时无法启动</h2><p>请使用支持 WebGL 的 Chrome 或 Edge，并开启浏览器硬件加速。</p><p id="fatalDetail"></p></div></div>
-</main><script type="module" src="game.js"></script></body></html>
+</main><script type="module" src="src/game.js"></script></body></html>
