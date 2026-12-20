@@ -1,0 +1,9 @@
+Spring Rig (CC-BY) Blender Foundation | studio.blender.org
+Source character: https://studio.blender.org/characters/spring/v1/
+Original archive: https://studio.blender.org/download-source/files/1b/1bffff08b464375d842e7da43b4f5293/1bffff08b464375d842e7da43b4f5293.zip
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Adaptations for Cloudmender: original Spring body/clothes meshes and UVs are retained, original Cycles material colors/normal/roughness baked for real-time rendering, movie skin cages converted to an anatomical humanoid game skin, native gait retargeted. Original Spring head/hair removed and the separately licensed Grab3D CC0 approved teen face/hair attached. No endorsement by Blender Foundation implied.
+
+Grab3D teen original face/hair/animation: see LICENSE-poet-native.txt.

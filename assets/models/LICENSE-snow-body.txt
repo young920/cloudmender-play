@@ -1,0 +1,7 @@
+Blender Studio Snow Rig v4.2 — CC BY 4.0
+
+Credit: “Snow Rig (CC) Blender Foundation | studio.blender.org”
+Source: https://studio.blender.org/characters/snow/v4/
+License: https://creativecommons.org/licenses/by/4.0/
+
+This game adaptation uses Snow’s authored male body, shirt, trousers, shoes, and skinning as a base. It changes materials, trims unused body surfaces, retargets the native walk/run animation, and combines the model with a separately licensed Grab3D face and curls. The original Snow face and rig controls are not included in the game export.
